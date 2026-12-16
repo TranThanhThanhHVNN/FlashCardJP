@@ -55,6 +55,7 @@ struct StudySessionView: View {
 
     @State private var currentIndex = 0
     @State private var isFlipped = false
+    @State private var dragOffset: CGFloat = 0
 
     private var cards: [FlashCard] {
         store.deck(for: deck.id)?.cards ?? deck.cards
@@ -89,11 +90,28 @@ struct StudySessionView: View {
 
                     flashcardBody(card: card)
                         .padding(.horizontal)
+                        .offset(x: dragOffset * 0.45)
                         .onTapGesture {
                             withAnimation(.spring(response: 0.38, dampingFraction: 0.8)) {
                                 isFlipped.toggle()
                             }
                         }
+                        .gesture(
+                            DragGesture(minimumDistance: 24)
+                                .onChanged { value in
+                                    dragOffset = value.translation.width
+                                }
+                                .onEnded { value in
+                                    if value.translation.width < -65 {
+                                        move(by: 1)
+                                    } else if value.translation.width > 65 {
+                                        move(by: -1)
+                                    }
+                                    withAnimation(.spring(response: 0.25, dampingFraction: 0.85)) {
+                                        dragOffset = 0
+                                    }
+                                }
+                        )
 
                     Spacer(minLength: 4)
 

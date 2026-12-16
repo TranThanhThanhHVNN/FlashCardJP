@@ -47,18 +47,28 @@ struct WidgetCardView: View {
 
     private func mediumHorizontalLayout(card: FlashCard) -> some View {
         HStack(spacing: 12) {
-            illustrationPanel(card: card, width: 102)
+            // Tap anywhere on the left illustration panel to move to the next card
+            Button(intent: NextCardIntent()) {
+                illustrationPanel(card: card, width: 106)
+            }
+            .buttonStyle(.plain)
 
-            VStack(alignment: .leading, spacing: 5) {
+            VStack(alignment: .leading, spacing: 6) {
                 headerControls(card: card)
 
-                if entry.isFlipped {
-                    flippedContent(card: card)
-                } else {
-                    frontContent(card: card)
+                // Tap anywhere on the vocabulary area to flip front/back
+                Button(intent: FlipCardIntent()) {
+                    VStack(alignment: .leading, spacing: 4) {
+                        if entry.isFlipped {
+                            flippedContent(card: card)
+                        } else {
+                            frontContent(card: card)
+                        }
+                    }
+                    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+                    .contentShape(Rectangle())
                 }
-
-                Spacer(minLength: 0)
+                .buttonStyle(.plain)
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
         }
@@ -68,70 +78,75 @@ struct WidgetCardView: View {
     // MARK: - Large Widget (systemLarge)
 
     private func largeLayout(card: FlashCard) -> some View {
-        VStack(alignment: .leading, spacing: 10) {
+        VStack(alignment: .leading, spacing: 12) {
             HStack(spacing: 12) {
-                illustrationPanel(card: card, width: 112)
-                    .frame(height: 112)
+                Button(intent: NextCardIntent()) {
+                    illustrationPanel(card: card, width: 118)
+                        .frame(height: 118)
+                }
+                .buttonStyle(.plain)
 
                 VStack(alignment: .leading, spacing: 6) {
                     headerControls(card: card)
-                    Text(card.japaneseWord)
-                        .font(.system(size: 30, weight: .bold, design: .rounded))
-                        .minimumScaleFactor(0.6)
-                        .lineLimit(1)
                     if !card.displayReading.isEmpty {
                         Text(card.displayReading)
-                            .font(.subheadline.weight(.medium))
+                            .font(.system(size: 16, weight: .medium))
                             .foregroundStyle(.secondary)
                     }
+                    Text(card.japaneseWord)
+                        .font(.system(size: 34, weight: .bold, design: .rounded))
+                        .minimumScaleFactor(0.55)
+                        .lineLimit(1)
                     Spacer(minLength: 0)
                 }
             }
 
             Divider()
 
-            if entry.isFlipped || entry.showMeaningOnFront {
+            Button(intent: FlipCardIntent()) {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text(card.vietnameseMeaning)
-                        .font(.title3.weight(.semibold))
-                        .foregroundStyle(.primary)
-                        .lineLimit(2)
+                    if entry.isFlipped || entry.showMeaningOnFront {
+                        Text(card.vietnameseMeaning)
+                            .font(.title3.weight(.bold))
+                            .foregroundStyle(card.wordType.badgeColor)
+                            .lineLimit(2)
 
-                    if !card.exampleJapanese.isEmpty {
-                        VStack(alignment: .leading, spacing: 3) {
-                            Text("Ví dụ:")
-                                .font(.caption2.weight(.semibold))
-                                .foregroundStyle(.secondary)
-                            Text(card.exampleJapanese)
-                                .font(.subheadline)
-                                .lineLimit(2)
-                            if !card.exampleVietnamese.isEmpty {
-                                Text(card.exampleVietnamese)
-                                    .font(.caption)
+                        if !card.exampleJapanese.isEmpty {
+                            VStack(alignment: .leading, spacing: 4) {
+                                Text("Ví dụ:")
+                                    .font(.caption.weight(.semibold))
                                     .foregroundStyle(.secondary)
+                                Text(card.exampleJapanese)
+                                    .font(.subheadline.weight(.medium))
+                                    .foregroundStyle(.primary)
                                     .lineLimit(2)
+                                if !card.exampleVietnamese.isEmpty {
+                                    Text(card.exampleVietnamese)
+                                        .font(.caption)
+                                        .foregroundStyle(.secondary)
+                                        .lineLimit(2)
+                                }
                             }
                         }
+                    } else {
+                        Spacer(minLength: 8)
+                        HStack {
+                            Spacer()
+                            Label("Chạm để xem nghĩa & ví dụ", systemImage: "eye.fill")
+                                .font(.subheadline.weight(.semibold))
+                                .foregroundStyle(.primary)
+                                .padding(.horizontal, 16)
+                                .padding(.vertical, 10)
+                                .background(.primary.opacity(0.08), in: Capsule())
+                            Spacer()
+                        }
+                        Spacer(minLength: 8)
                     }
                 }
-            } else {
-                Spacer()
-                HStack {
-                    Spacer()
-                    Button(intent: FlipCardIntent()) {
-                        Label("Lật để xem nghĩa & ví dụ", systemImage: "arrow.triangle.2.circlepath")
-                            .font(.subheadline.weight(.medium))
-                            .padding(.horizontal, 14)
-                            .padding(.vertical, 8)
-                            .background(card.wordType.badgeColor.opacity(0.14), in: Capsule())
-                    }
-                    .buttonStyle(.plain)
-                    Spacer()
-                }
-                Spacer()
+                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+                .contentShape(Rectangle())
             }
-
-            Spacer(minLength: 0)
+            .buttonStyle(.plain)
         }
         .padding(14)
     }
@@ -139,7 +154,7 @@ struct WidgetCardView: View {
     // MARK: - Shared Subviews
 
     private func illustrationPanel(card: FlashCard, width: CGFloat) -> some View {
-        ZStack(alignment: .bottomLeading) {
+        ZStack(alignment: .bottom) {
             if let image = entry.cardImage {
                 Image(uiImage: image)
                     .resizable()
@@ -151,122 +166,111 @@ struct WidgetCardView: View {
                 ZStack {
                     LinearGradient(
                         colors: [
-                            card.wordType.badgeColor.opacity(0.85),
-                            card.wordType.badgeColor.opacity(0.45)
+                            card.wordType.badgeColor.opacity(0.88),
+                            card.wordType.badgeColor.opacity(0.48)
                         ],
                         startPoint: .topLeading,
                         endPoint: .bottomTrailing
                     )
 
                     Image(systemName: card.symbolFallback ?? "character.book.closed.fill")
-                        .font(.system(size: 34, weight: .semibold))
+                        .font(.system(size: 36, weight: .semibold))
                         .foregroundStyle(.white.opacity(0.92))
+                        .offset(y: -6)
                 }
                 .frame(width: width)
                 .frame(maxHeight: .infinity)
             }
 
-            // Card counter pill in bottom-left of image
-            HStack(spacing: 4) {
+            // Card counter + tap-to-next hint pill
+            HStack {
                 Text("\(entry.cardIndex + 1)/\(max(entry.totalCards, 1))")
-                    .font(.system(size: 10, weight: .bold, design: .rounded))
-                    .foregroundStyle(.white)
+                    .font(.system(size: 11, weight: .bold, design: .rounded))
+                Spacer(minLength: 2)
+                Text("Tiếp ›")
+                    .font(.system(size: 11, weight: .bold))
             }
-            .padding(.horizontal, 6)
-            .padding(.vertical, 3)
-            .background(.black.opacity(0.45), in: Capsule())
+            .foregroundStyle(.white)
+            .padding(.horizontal, 8)
+            .padding(.vertical, 4)
+            .background(.black.opacity(0.48), in: Capsule())
             .padding(6)
         }
-        .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
+        .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
         .overlay(
-            RoundedRectangle(cornerRadius: 14, style: .continuous)
+            RoundedRectangle(cornerRadius: 16, style: .continuous)
                 .strokeBorder(.primary.opacity(0.08), lineWidth: 0.5)
         )
     }
 
     private func headerControls(card: FlashCard) -> some View {
-        HStack(spacing: 6) {
+        HStack(spacing: 8) {
             Text(card.wordType.shortLabel)
-                .font(.system(size: 10, weight: .bold))
+                .font(.system(size: 12, weight: .bold))
                 .foregroundStyle(card.wordType.badgeColor)
-                .padding(.horizontal, 7)
-                .padding(.vertical, 3)
-                .background(card.wordType.badgeColor.opacity(0.14), in: Capsule())
+                .padding(.horizontal, 10)
+                .padding(.vertical, 4)
+                .background(card.wordType.badgeColor.opacity(0.15), in: Capsule())
                 .lineLimit(1)
 
             Spacer(minLength: 4)
 
             Button(intent: ToggleMasteredIntent()) {
-                Image(systemName: card.isMastered ? "checkmark.circle.fill" : "checkmark.circle")
-                    .font(.system(size: 13, weight: .semibold))
-                    .foregroundStyle(card.isMastered ? .green : .secondary)
-                    .frame(width: 24, height: 24)
-                    .background(.primary.opacity(0.06), in: Circle())
-            }
-            .buttonStyle(.plain)
-
-            Button(intent: FlipCardIntent()) {
-                Image(systemName: entry.isFlipped ? "eye.slash.fill" : "eye.fill")
-                    .font(.system(size: 12, weight: .semibold))
-                    .foregroundStyle(entry.isFlipped ? card.wordType.badgeColor : .primary)
-                    .frame(width: 24, height: 24)
-                    .background(.primary.opacity(0.06), in: Circle())
-            }
-            .buttonStyle(.plain)
-
-            Button(intent: NextCardIntent()) {
-                Image(systemName: "arrow.triangle.2.circlepath")
-                    .font(.system(size: 12, weight: .bold))
-                    .foregroundStyle(.primary)
-                    .frame(width: 24, height: 24)
-                    .background(.primary.opacity(0.09), in: Circle())
+                Image(systemName: "checkmark")
+                    .font(.system(size: 15, weight: .bold))
+                    .foregroundStyle(card.isMastered ? .white : .primary)
+                    .frame(width: 34, height: 34)
+                    .background(
+                        card.isMastered ? Color.green : Color.primary.opacity(0.08),
+                        in: Circle()
+                    )
             }
             .buttonStyle(.plain)
         }
     }
 
     private func frontContent(card: FlashCard) -> some View {
-        VStack(alignment: .leading, spacing: 3) {
+        VStack(alignment: .leading, spacing: 2) {
+            Spacer(minLength: 0)
+
             if !card.displayReading.isEmpty {
                 Text(card.displayReading)
-                    .font(.system(size: 12, weight: .medium))
+                    .font(.system(size: 15, weight: .medium))
                     .foregroundStyle(.secondary)
                     .lineLimit(1)
             }
 
             Text(card.japaneseWord)
-                .font(.system(size: 25, weight: .bold, design: .rounded))
+                .font(.system(size: 32, weight: .bold, design: .rounded))
                 .foregroundStyle(.primary)
                 .minimumScaleFactor(0.55)
                 .lineLimit(1)
 
             if entry.showMeaningOnFront {
                 Text(card.vietnameseMeaning)
-                    .font(.system(size: 13, weight: .semibold))
+                    .font(.system(size: 15, weight: .bold))
                     .foregroundStyle(card.wordType.badgeColor)
                     .lineLimit(1)
 
                 if !card.exampleJapanese.isEmpty {
                     Text(card.exampleJapanese)
-                        .font(.system(size: 11))
+                        .font(.system(size: 12))
                         .foregroundStyle(.secondary)
-                        .lineLimit(2)
+                        .lineLimit(1)
                 }
+                Spacer(minLength: 0)
             } else {
                 Spacer(minLength: 2)
-                Button(intent: FlipCardIntent()) {
-                    HStack(spacing: 4) {
-                        Image(systemName: "hand.tap.fill")
-                            .font(.system(size: 10))
-                        Text("Xem nghĩa & câu ví dụ")
-                            .font(.system(size: 11, weight: .medium))
-                    }
-                    .foregroundStyle(.secondary)
-                    .padding(.horizontal, 8)
-                    .padding(.vertical, 4)
-                    .background(.primary.opacity(0.05), in: Capsule())
+                HStack(spacing: 5) {
+                    Image(systemName: "eye.fill")
+                        .font(.system(size: 11, weight: .semibold))
+                    Text("Xem nghĩa & ví dụ")
+                        .font(.system(size: 12, weight: .semibold))
                 }
-                .buttonStyle(.plain)
+                .foregroundStyle(.primary)
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 6)
+                .background(.primary.opacity(0.07), in: Capsule())
             }
         }
     }
@@ -275,35 +279,38 @@ struct WidgetCardView: View {
         VStack(alignment: .leading, spacing: 3) {
             HStack(alignment: .firstTextBaseline, spacing: 5) {
                 Text(card.japaneseWord)
-                    .font(.system(size: 14, weight: .bold, design: .rounded))
+                    .font(.system(size: 15, weight: .bold, design: .rounded))
+                    .foregroundStyle(.primary)
                     .lineLimit(1)
                 if !card.displayReading.isEmpty {
                     Text("(\(card.displayReading))")
-                        .font(.system(size: 11))
+                        .font(.system(size: 12))
                         .foregroundStyle(.secondary)
                         .lineLimit(1)
                 }
             }
 
             Text(card.vietnameseMeaning)
-                .font(.system(size: 15, weight: .bold))
+                .font(.system(size: 17, weight: .bold))
                 .foregroundStyle(card.wordType.badgeColor)
                 .lineLimit(2)
-                .minimumScaleFactor(0.85)
+                .minimumScaleFactor(0.8)
 
             if !card.exampleJapanese.isEmpty {
                 Text(card.exampleJapanese)
-                    .font(.system(size: 11, weight: .medium))
+                    .font(.system(size: 12.5, weight: .medium))
                     .foregroundStyle(.primary)
                     .lineLimit(2)
             }
 
             if !card.exampleVietnamese.isEmpty {
                 Text(card.exampleVietnamese)
-                    .font(.system(size: 10.5))
+                    .font(.system(size: 12))
                     .foregroundStyle(.secondary)
-                    .lineLimit(2)
+                    .lineLimit(1)
             }
+
+            Spacer(minLength: 0)
         }
     }
 
