@@ -1,0 +1,68 @@
+name: Build Unsigned iOS IPA
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-ipa:
+    name: Build FlashCardJP (.ipa)
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: |
+          sudo xcode-select -s /Applications/Xcode.app/Contents/Developer || true
+          xcodebuild -version
+
+      - name: Install XcodeGen
+        run: |
+          if ! command -v xcodegen &> /dev/null; then
+            brew install xcodegen
+          fi
+          xcodegen --version
+
+      - name: Generate Xcode project
+        run: xcodegen generate
+
+      - name: Build unsigned archive
+        run: |
+          xcodebuild archive \
+            -project FlashCardJP.xcodeproj \
+            -scheme FlashCardJP \
+            -configuration Release \
+            -destination "generic/platform=iOS" \
+            -archivePath "$RUNNER_TEMP/FlashCardJP.xcarchive" \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO
+
+      - name: Package unsigned IPA
+        run: |
+          APP_PATH="$RUNNER_TEMP/FlashCardJP.xcarchive/Products/Applications/FlashCardJP.app"
+          if [ ! -d "$APP_PATH" ]; then
+            echo "Error: FlashCardJP.app not found at $APP_PATH"
+            find "$RUNNER_TEMP/FlashCardJP.xcarchive" -maxdepth 4
+            exit 1
+          fi
+
+          mkdir -p "$RUNNER_TEMP/ipa_stage/Payload"
+          cp -R "$APP_PATH" "$RUNNER_TEMP/ipa_stage/Payload/"
+          mkdir -p dist
+          cd "$RUNNER_TEMP/ipa_stage"
+          zip -qry "$GITHUB_WORKSPACE/dist/FlashCardJP-unsigned.ipa" Payload
+          cd "$GITHUB_WORKSPACE"
+          ls -lh dist/FlashCardJP-unsigned.ipa
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: FlashCardJP-unsigned-ipa
+          path: dist/FlashCardJP-unsigned.ipa
+          retention-days: 30
