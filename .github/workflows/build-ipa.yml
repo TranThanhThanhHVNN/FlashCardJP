@@ -54,6 +54,16 @@ jobs:
 
           mkdir -p "$RUNNER_TEMP/ipa_stage/Payload"
           cp -R "$APP_PATH" "$RUNNER_TEMP/ipa_stage/Payload/"
+          APP_STAGE="$RUNNER_TEMP/ipa_stage/Payload/FlashCardJP.app"
+
+          if [ -d "$APP_STAGE/PlugIns/FlashCardJPWidget.appex" ]; then
+            codesign --force --sign - --entitlements "FlashCardWidgetExtension/FlashCardWidgetExtension.entitlements" "$APP_STAGE/PlugIns/FlashCardJPWidget.appex"
+          fi
+          codesign --force --sign - --entitlements "FlashCardWidgetApp/FlashCardWidgetApp.entitlements" "$APP_STAGE"
+
+          codesign -d --entitlements :- "$APP_STAGE" || true
+          codesign -d --entitlements :- "$APP_STAGE/PlugIns/FlashCardJPWidget.appex" || true
+
           mkdir -p dist
           cd "$RUNNER_TEMP/ipa_stage"
           zip -qry "$GITHUB_WORKSPACE/dist/FlashCardJP-unsigned.ipa" Payload

@@ -185,12 +185,18 @@ struct DeckDetailView: View {
                 .frame(width: 52, height: 52)
                 .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
         } else {
+            let visual = CardIllustrationResolver.resolve(for: card)
             ZStack {
                 RoundedRectangle(cornerRadius: 10, style: .continuous)
-                    .fill(card.wordType.badgeColor.opacity(0.16))
-                Image(systemName: card.symbolFallback ?? "character.book.closed.fill")
-                    .font(.title3)
-                    .foregroundStyle(card.wordType.badgeColor)
+                    .fill(
+                        LinearGradient(
+                            colors: visual.gradientColors,
+                            startPoint: .topLeading,
+                            endPoint: .bottomTrailing
+                        )
+                    )
+                Text(visual.emoji)
+                    .font(.title2)
             }
             .frame(width: 52, height: 52)
         }

@@ -1,0 +1,100 @@
+努力 | どりょく | Nỗ lực, cố gắng | Danh từ | 努力すれば、夢が叶います。 | Nếu cố gắng thì ước mơ sẽ thành hiện thực.
+成功 | せいこう | Thành công | Danh từ | 試験に成功しました。 | Tôi đã đỗ kỳ thi.
+高齢 | こうれい | Cao tuổi | Danh từ |  | 
+年上 | としうえ | Hơn tuổi | Danh từ | 私の姉は兄より年上です。 | Chị gái tôi nhiều tuổi hơn anh trai tôi.
+目上 | めうえ | Bề trên | Danh từ |  | 
+先輩 | せんぱい | Tiền bối | Danh từ |  | 
+後輩 | こうはい | Hậu bối | Danh từ |  | 
+上司 | じょうし | Cấp trên | Danh từ | 彼の反抗的な態度に上司は腹を立てた。 | Thái độ thách đố của anh ta khiến thủ trưởng tức giận.
+知り合い | しりあい | Người quen | Danh từ | お知り合いなんですか？ | Các bạn có quen nhau không?
+友人 | ゆうじん | Bạn bè, bạn thân | Danh từ | トムは古くからの友人です。 | Tom là bạn thân của tôi từ rất lâu rồi.
+仲 | なか | Mối quan hệ | Danh từ |  | 
+生年月日 | せいねんがっぴ | Ngày tháng năm sinh | Danh từ |  | 
+誕生 | たんじょう | Sự ra đời | Danh từ |  | 
+年 | とし | Năm | Danh từ | 彼女はだいたい私と同じ年だ。 | Cô ấy tầm tuổi tôi.
+故郷 | こきょう | Quê hương | Danh từ | ロンドンは彼らの第二の故郷です。 | London là quê hương thứ hai của họ.
+成長 | せいちょう | Trưởng thành, phát triển | Danh từ | 日本経済は急速に成長した。 | Kinh tế Nhật Bản đang phát triển nhanh chóng.
+成人 | せいじん | Người trưởng thành | Danh từ | 多くの若い成人は、晩に出かけることを好む。 | Nhiều người trẻ thích đi ra ngoài vào buổi tối.
+合格 | ごうかく | Thi đỗ, trúng tuyển | Danh từ | 彼は入試に合格しそうだ。 | Có vẻ như anh ấy sẽ đỗ kỳ thi đầu vào.
+進学 | しんがく | Học lên | Danh từ |  | 
+退学 | たいがく | Sự bỏ học | Danh từ | トムは校則を破って退学になった。 | Tom bị đuổi học vì vi phạm nội quy nhà trường.
+就職 | しゅうしょく | Sự tìm việc | Danh từ | 大学へ行くか就職するか、まだ決めていません。 | Tôi chưa quyết định được là nên đi học đại học hay là đi tìm việc.
+退職 | たいしょく | Nghỉ việc | Danh từ |  | 
+失業 | しつぎょう | Thất nghiệp | Danh từ | 彼は失業した。 | Anh ấy đã thất nghiệp.
+残業 | ざんぎょう | Làm thêm giờ | Danh từ | 今日は残業をしないつもりです。 | Hôm nay tôi định sẽ không làm thêm giờ.
+通勤 | つうきん | Đi làm (đi và về) | Danh từ | 自転車で通勤しています。 | Tôi đi làm bằng xe đạp.
+学歴 | がくれき | Bằng cấp | Danh từ |  | 
+面接 | めんせつ | Phỏng vấn | Danh từ | 面接はうまくいきました！ | Tôi đã thể hiện rất tốt ở buổi phỏng vấn!
+休憩 | きゅうけい | Nghỉ giải lao | Danh từ | 運動した後は休憩したほうがいいよ。 | Sau khi tập thể dục, bạn nên nghỉ ngơi một chút thì tốt hơn đấy.
+観光 | かんこう | Tham quan | Danh từ |  | 
+帰国 | きこく | Về nước | Danh từ |  | 
+帰省 | きせい | Về quê | Danh từ |  | 
+帰宅 | きたく | Về nhà | Danh từ | 父は週末に帰宅します。 | Bố tôi cuối tuần sẽ về nhà.
+参加 | さんか | Tham gia | Danh từ | 多くの国がオリンピックに参加した。 | Đã có rất nhiều quốc gia tham dự Olympic.
+出席 | しゅっせき | Tham gia, có mặt | Danh từ | 出席したい。 | Tôi muốn tham gia.
+欠席 | けっせき | Vắng mặt | Danh từ |  | 
+遅刻 | ちこく | Đến muộn | Danh từ | 僕は寝坊して学校に遅刻した。 | Tôi đã ngủ dậy muộn và bị muộn học.
+化粧 | けしょう | Trang điểm | Danh từ | 日本の女性は化粧をする時間がない時にマスクをします。 | Khi không có thời gian trang điểm, phụ nữ Nhật Bản sẽ đeo khẩu trang.
+計算 | けいさん | Kế toán, tính toán, thanh toán | Danh từ | 私は来週いくらお金を使うか計算しなければならない。 | Tôi phải tính xem tuần sau tôi sẽ dùng bao nhiêu tiền.
+計画 | けいかく | Kế hoạch | Danh từ | 私達はその計画を実行した。 | Chúng tôi thực hiện kế hoạch đó.
+失敗 | しっぱい | Thất bại | Danh từ | 失敗は成功のもと。 | Thất bại là mẹ thành công.
+整理 | せいり | Sắp xếp, chỉnh sửa | Danh từ |  | 
+注文 | ちゅうもん | Đặt hàng, gọi món | Danh từ | 魚は注文していない。 | Tôi không gọi món cá.
+貯金 | ちょきん | Tiết kiệm, tiền tiết kiệm | Danh từ | 貯金したい。 | 我慢
+徹夜 | てつや | Thức suốt đêm | Danh từ | 弟はよく徹夜をする。 | Em trai tôi hay thức đêm.
+引っ越し | ひっこし | Chuyển nhà | Danh từ | 彼は東京に引っ越した。 | Anh ta đã chuyển nhà tới Tokyo.
+身長 | しんちょう | Chiều cao (cơ thể) | Danh từ | トムは私より身長が高いです。 | Tom cao hơn tôi.
+体重 | たいじゅう | Cân nặng | Danh từ | 最近、体重が増えちゃった。 | Dạo này, tôi đã tăng cân.
+会 | かい | Bữa tiệc, gặp | Danh từ | 君に会いたい。 | Anh muốn gặp em.
+思い出 | おもいで | Nhớ lại, hồi ức, kỉ niệm | Danh từ | 彼らの名前が思い出せなかった。 | Tôi không thể nhớ nổi tên của họ.
+冗談 | じょうだん | Đùa cợt, nói đùa | Danh từ | 冗談でしょ！ | Mày đùa tao à!
+おしゃべり | おしゃべり | Nói chuyện, nói nhiều | Danh từ |  | 
+遠慮 | えんりょ | Khách khí, ngại ngần | Danh từ | 何か聞きたいことあったら遠慮しないで聞いてね。 | Nếu có gì thắc mắc, đừng ngại hỏi nhé.
+我慢 | がまん | Chịu đựng, nhẫn nại | Danh từ | 彼には我慢できない。 | Tôi không thể chịu được anh ta.
+迷惑 | めいわく | Làm phiền, quấy rầy | Danh từ | いつも迷惑かけてごめんなさい。 | Tôi xin lỗi vì lúc nào cũng làm phiền bạn.
+想像 | そうぞう | Tưởng tượng | Danh từ |  | 
+太陽 | たいよう | Mặt trời | Danh từ | 太陽が西に傾いた。 | Mặt trời đã ngả đằng Tây.
+温度 | おんど | Nhiệt độ | Danh từ |  | 
+湿度 | しつど | Độ ẩm | Danh từ | 暖かく湿度の高い天候は、犯罪数を増加させる。 | Thời tiết ấm áp, có độ ẩm cao sẽ làm gia tăng số vụ phạm tội.
+湿気 | しっけ | Hơi ẩm, sự ẩm ướt | Danh từ |  | 
+梅雨 | つゆ | Mùa mưa | Danh từ |  | 
+かび | かび | Nấm mốc | Danh từ |  | 
+皮 | かわ | Da, vỏ | Danh từ | 授業をしながらジャガイモの皮をむく先生もいる。 | Cũng có giáo viên vừa dạy vừa gọt vỏ khoai tây.
+画面 | がめん | Màn hình | Danh từ | 画面もうちょっと明るくできますか？ | Bạn có thể cho màn hình sáng hơn một chút có được không?
+記事 | きじ | Kí sự, phóng sự | Danh từ |  | 
+小銭 | こぜに | Tiền lẻ | Danh từ | 小銭をお持ちですか。 | Bạn có tiền lẻ không?
+ごちそう | ごちそう | Yến tiệc, Chiêu đãi, khao | Danh từ |  | 
+作者 | さくしゃ | Tác giả | Danh từ |  | 
+制服 | せいふく | Đồng phục | Danh từ | アメリカの警官は青い制服を着ている。 | Cảnh sát Mỹ mặc đồng phục màu xanh da trời.
+洗剤 | せんざい | Bột giặt, chất tẩy | Danh từ |  | 
+底 | そこ | Đế, đáy, phần dưới cùng | Danh từ |  | 
+寺 | てら | Chùa | Danh từ | ここにはかつて古いお寺がありました。 | Ở đây từng có một ngôi chùa cổ.
+道路 | どうろ | Con đường | Danh từ |  | 
+坂 | さか | Dốc | Danh từ |  | 
+灰 | はい | Tàn, tro | Danh từ |  | 
+判 | はん | Con dấu, phán đoán | Danh từ | 私は机に書き置きを見つけたが、誰が書いたものか判らない。 | Tôi tìm thấy một mảnh giấy có chữ trên bàn, nhưng tôi không biết ai đã viết nó.
+名刺 | めいし | Danh thiếp | Danh từ |  | 
+免許 | めんきょ | Giấy phép, sự cho phép | Danh từ | 車の免許、持ってないの？ | Bạn không có bằng lái xe à?
+多く | おおく | Nhiều | Phó từ | 彼は多くの称賛を得た。 | Anh ấy nhận được rất nhiều lời khen.
+前半 | ぜんはん | Phần đầu | Danh từ |  | 
+後半 | こうはん | Phần sau | Danh từ | 社長の挨拶が長くて式の後半が押せ押せになってしまった。 | Bài phát biểu chào mừng của giám đốc quá dài, đã khiến cho nửa sau của buổi lễ bị quá giờ.
+最高 | さいこう | Cao nhất | Danh từ | 私は最高だ。 | Tôi là nhất.
+最低 | さいてい | Thấp nhất | Danh từ |  | 
+最初 | さいしょ | Đầu tiên | Danh từ | 大抵、トムが最初に文句言うよね。 | Thường thì Tom là người đầu tiên phàn nàn.
+最後 | さいご | Cuối cùng | Danh từ | 最後に笑ったのは彼だった。 | Anh ấy là người cười cuối cùng.
+自動 | じどう | Tự động | Danh từ |  | 
+種類 | しゅるい | Loại, chủng loại | Danh từ | ハリケーンの種類は風速によって決まります。 | Bão xoáy được phân loại dựa trên tốc độ gió.
+性質 | せいしつ | Tính chất | Danh từ |  | 
+順番 | じゅんばん | Thứ tự, lần lượt | Danh từ |  | 
+番 | ばん | Lượt, trông coi | Danh từ | 今度はあなたが運転する番だ。 | Lần này đến lượt bạn lái.
+値上がり | ねあがり | Tăng giá | Danh từ |  | 
+生 | なま | Nguyên chất, Tươi | Danh từ | 鳶が鷹を生む。 | Mẹ rắn con rồng.
+渇く | かわく | Khát | Động từ nhóm 1 |  | 
+嗅ぐ | かぐ | Ngửi | Động từ nhóm 1 |  | 
+叩く | たたく | Đánh vỗ | Động từ nhóm 1 |  | 
+殴る | なぐる | Đấm | Động từ nhóm 1 |  | 
+ける | ける | Đá | Động từ nhóm 2 | トムは明日僕らと一緒に行ける。 | Tom có thể đi với chúng tôi ngày mai.
+抱く | だく | Ôm, ẵm, bế | Động từ nhóm 1 |  | 
+倒れる | たおれる | Đổ, ngã | Động từ nhóm 2 | 貧血で倒れました。 | Tôi ngã gục xuống vì thiếu máu.
+倒す | たおす | Làm đổ | Động từ nhóm 1 |  | 
+起こす | おこす | Đánh thức | Động từ nhóm 1 | 何が起こったんだ？ | Có chuyện gì vậy?

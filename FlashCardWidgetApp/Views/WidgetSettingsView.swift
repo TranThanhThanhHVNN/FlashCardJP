@@ -18,7 +18,7 @@ struct WidgetSettingsView: View {
     var body: some View {
         NavigationStack {
             Form {
-                Section("Xem trước Widget ngang (Cỡ Trung bình)") {
+                Section("Xem trước Widget (Cỡ Lớn)") {
                     widgetPreviewCard
                         .listRowInsets(EdgeInsets(top: 10, leading: 12, bottom: 10, trailing: 12))
                         .listRowBackground(Color.clear)
@@ -54,8 +54,8 @@ struct WidgetSettingsView: View {
                 Section("Cách đưa Widget lên màn hình chính iPhone") {
                     Label("1. Nhấn giữ khoảng trống trên màn hình chính iPhone.", systemImage: "1.circle")
                     Label("2. Chạm nút + (hoặc Sửa -> Thêm tiện ích) ở góc trên.", systemImage: "2.circle")
-                    Label("3. Tìm \"FlashCard Tiếng Nhật\" và chọn cỡ ngang (Trung bình).", systemImage: "3.circle")
-                    Label("4. Trên Widget: chạm ảnh trái để đổi từ, chạm từ vựng để lật xem nghĩa & ví dụ, chạm nút ✓ để đánh dấu thuộc.", systemImage: "4.circle")
+                    Label("3. Tìm \"FlashCard Tiếng Nhật\" và chọn cỡ Lớn hoặc Ngang.", systemImage: "3.circle")
+                    Label("4. Trên Widget: dùng 2 nút mũi tên ← → để chuyển từ, chạm chữ để xem nghĩa, chạm ✓ để đánh dấu thuộc.", systemImage: "4.circle")
                 }
                 .font(.subheadline)
 
@@ -97,170 +97,194 @@ struct WidgetSettingsView: View {
     private var widgetPreviewCard: some View {
         if let card = previewInfo.card {
             let image = FlashCardPersistence.loadCardImage(fileName: card.imageFileName)
+            let visual = CardIllustrationResolver.resolve(for: card)
 
-            HStack(spacing: 12) {
-                Button {
-                    FlashCardPersistence.moveCard(step: 1)
-                    store.reloadFromDisk()
-                    WidgetCenter.shared.reloadAllTimelines()
-                    previewFlipped = false
-                } label: {
-                    ZStack(alignment: .bottom) {
+            VStack(alignment: .leading, spacing: 10) {
+                HStack(spacing: 12) {
+                    ZStack(alignment: .bottomLeading) {
                         if let image {
                             Image(uiImage: image)
                                 .resizable()
                                 .scaledToFill()
-                                .frame(width: 106, height: 136)
+                                .frame(width: 112, height: 112)
                                 .clipped()
                         } else {
                             ZStack {
                                 LinearGradient(
-                                    colors: [card.wordType.badgeColor.opacity(0.88), card.wordType.badgeColor.opacity(0.48)],
+                                    colors: visual.gradientColors,
                                     startPoint: .topLeading,
                                     endPoint: .bottomTrailing
                                 )
-                                Image(systemName: card.symbolFallback ?? "character.book.closed.fill")
-                                    .font(.system(size: 36, weight: .semibold))
-                                    .foregroundStyle(.white.opacity(0.92))
-                                    .offset(y: -6)
+                                Circle()
+                                    .fill(.white.opacity(0.18))
+                                    .frame(width: 72, height: 72)
+                                Text(visual.emoji)
+                                    .font(.system(size: 48))
                             }
-                            .frame(width: 106, height: 136)
+                            .frame(width: 112, height: 112)
                         }
 
-                        HStack {
-                            Text("\(previewInfo.index + 1)/\(max(previewInfo.total, 1))")
-                                .font(.system(size: 11, weight: .bold, design: .rounded))
-                            Spacer(minLength: 2)
-                            Text("Tiếp ›")
-                                .font(.system(size: 11, weight: .bold))
-                        }
-                        .foregroundStyle(.white)
-                        .padding(.horizontal, 8)
-                        .padding(.vertical, 4)
-                        .background(.black.opacity(0.48), in: Capsule())
-                        .padding(6)
+                        Text("\(previewInfo.index + 1)/\(max(previewInfo.total, 1))")
+                            .font(.system(size: 10.5, weight: .bold, design: .rounded))
+                            .foregroundStyle(.white)
+                            .padding(.horizontal, 7)
+                            .padding(.vertical, 3)
+                            .background(.black.opacity(0.45), in: Capsule())
+                            .padding(6)
                     }
                     .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+
+                    VStack(alignment: .leading, spacing: 6) {
+                        HStack(spacing: 8) {
+                            Text(card.wordType.shortLabel)
+                                .font(.system(size: 12, weight: .bold))
+                                .foregroundStyle(card.wordType.badgeColor)
+                                .padding(.horizontal, 10)
+                                .padding(.vertical, 4)
+                                .background(card.wordType.badgeColor.opacity(0.15), in: Capsule())
+
+                            Spacer()
+
+                            Button {
+                                FlashCardPersistence.toggleCurrentCardMastered()
+                                store.reloadFromDisk()
+                                WidgetCenter.shared.reloadAllTimelines()
+                            } label: {
+                                Image(systemName: "checkmark")
+                                    .font(.system(size: 15, weight: .bold))
+                                    .foregroundStyle(card.isMastered ? .white : .primary)
+                                    .frame(width: 34, height: 34)
+                                    .background(
+                                        card.isMastered ? Color.green : Color.primary.opacity(0.08),
+                                        in: Circle()
+                                    )
+                            }
+                            .buttonStyle(.plain)
+                        }
+
+                        Spacer(minLength: 0)
+
+                        if !card.displayReading.isEmpty {
+                            Text(card.displayReading)
+                                .font(.system(size: 15, weight: .medium))
+                                .foregroundStyle(.secondary)
+                                .lineLimit(1)
+                        }
+
+                        Text(card.japaneseWord)
+                            .font(.system(size: 30, weight: .bold, design: .rounded))
+                            .foregroundStyle(.primary)
+                            .lineLimit(1)
+                            .minimumScaleFactor(0.55)
+                    }
+                    .frame(height: 112)
+                }
+
+                Divider()
+
+                Button {
+                    withAnimation(.easeInOut(duration: 0.2)) {
+                        previewFlipped.toggle()
+                    }
+                } label: {
+                    VStack(alignment: .leading, spacing: 6) {
+                        if previewFlipped || store.widgetSettings.showMeaningOnFront {
+                            Text(card.vietnameseMeaning)
+                                .font(.system(size: 18, weight: .bold))
+                                .foregroundStyle(card.wordType.badgeColor)
+                                .lineLimit(2)
+
+                            if !card.exampleJapanese.isEmpty {
+                                VStack(alignment: .leading, spacing: 3) {
+                                    Text("Ví dụ:")
+                                        .font(.caption.weight(.semibold))
+                                        .foregroundStyle(.secondary)
+                                    Text(card.exampleJapanese)
+                                        .font(.system(size: 13.5, weight: .medium))
+                                        .foregroundStyle(.primary)
+                                        .lineLimit(2)
+                                    if !card.exampleVietnamese.isEmpty {
+                                        Text(card.exampleVietnamese)
+                                            .font(.system(size: 12))
+                                            .foregroundStyle(.secondary)
+                                            .lineLimit(2)
+                                    }
+                                }
+                            }
+                        } else {
+                            Spacer(minLength: 8)
+                            HStack {
+                                Spacer()
+                                Label("Chạm vào đây để xem nghĩa & ví dụ", systemImage: "eye.fill")
+                                    .font(.subheadline.weight(.semibold))
+                                    .foregroundStyle(.primary)
+                                    .padding(.horizontal, 14)
+                                    .padding(.vertical, 9)
+                                    .background(.primary.opacity(0.07), in: Capsule())
+                                Spacer()
+                            }
+                            Spacer(minLength: 8)
+                        }
+                    }
+                    .frame(maxWidth: .infinity, minHeight: 92, alignment: .topLeading)
+                    .contentShape(Rectangle())
                 }
                 .buttonStyle(.plain)
 
-                VStack(alignment: .leading, spacing: 6) {
-                    HStack(spacing: 8) {
-                        Text(card.wordType.shortLabel)
-                            .font(.system(size: 12, weight: .bold))
-                            .foregroundStyle(card.wordType.badgeColor)
-                            .padding(.horizontal, 10)
-                            .padding(.vertical, 4)
-                            .background(card.wordType.badgeColor.opacity(0.15), in: Capsule())
-
-                        Spacer()
-
-                        Button {
-                            FlashCardPersistence.toggleCurrentCardMastered()
-                            store.reloadFromDisk()
-                            WidgetCenter.shared.reloadAllTimelines()
-                        } label: {
-                            Image(systemName: "checkmark")
-                                .font(.system(size: 15, weight: .bold))
-                                .foregroundStyle(card.isMastered ? .white : .primary)
-                                .frame(width: 34, height: 34)
-                                .background(
-                                    card.isMastered ? Color.green : Color.primary.opacity(0.08),
-                                    in: Circle()
-                                )
-                        }
-                        .buttonStyle(.plain)
+                HStack(spacing: 10) {
+                    Button {
+                        FlashCardPersistence.moveCard(step: -1)
+                        store.reloadFromDisk()
+                        WidgetCenter.shared.reloadAllTimelines()
+                        previewFlipped = false
+                    } label: {
+                        Image(systemName: "arrow.left")
+                            .font(.system(size: 16, weight: .bold))
+                            .foregroundStyle(.primary)
+                            .frame(width: 54, height: 36)
+                            .background(.primary.opacity(0.08), in: Capsule())
                     }
+                    .buttonStyle(.plain)
 
                     Button {
                         withAnimation(.easeInOut(duration: 0.2)) {
                             previewFlipped.toggle()
                         }
                     } label: {
-                        VStack(alignment: .leading, spacing: 3) {
-                            if previewFlipped {
-                                HStack(alignment: .firstTextBaseline, spacing: 5) {
-                                    Text(card.japaneseWord)
-                                        .font(.system(size: 15, weight: .bold, design: .rounded))
-                                        .foregroundStyle(.primary)
-                                    if !card.displayReading.isEmpty {
-                                        Text("(\(card.displayReading))")
-                                            .font(.system(size: 12))
-                                            .foregroundStyle(.secondary)
-                                    }
-                                }
-                                Text(card.vietnameseMeaning)
-                                    .font(.system(size: 17, weight: .bold))
-                                    .foregroundStyle(card.wordType.badgeColor)
-                                    .lineLimit(2)
-
-                                if !card.exampleJapanese.isEmpty {
-                                    Text(card.exampleJapanese)
-                                        .font(.system(size: 12.5, weight: .medium))
-                                        .foregroundStyle(.primary)
-                                        .lineLimit(2)
-                                }
-                                if !card.exampleVietnamese.isEmpty {
-                                    Text(card.exampleVietnamese)
-                                        .font(.system(size: 12))
-                                        .foregroundStyle(.secondary)
-                                        .lineLimit(1)
-                                }
-                                Spacer(minLength: 0)
-                            } else {
-                                Spacer(minLength: 0)
-                                if !card.displayReading.isEmpty {
-                                    Text(card.displayReading)
-                                        .font(.system(size: 15, weight: .medium))
-                                        .foregroundStyle(.secondary)
-                                }
-                                Text(card.japaneseWord)
-                                    .font(.system(size: 32, weight: .bold, design: .rounded))
-                                    .foregroundStyle(.primary)
-                                    .lineLimit(1)
-                                    .minimumScaleFactor(0.55)
-
-                                if store.widgetSettings.showMeaningOnFront {
-                                    Text(card.vietnameseMeaning)
-                                        .font(.system(size: 15, weight: .bold))
-                                        .foregroundStyle(card.wordType.badgeColor)
-                                        .lineLimit(1)
-                                    if !card.exampleJapanese.isEmpty {
-                                        Text(card.exampleJapanese)
-                                            .font(.system(size: 12))
-                                            .foregroundStyle(.secondary)
-                                            .lineLimit(1)
-                                    }
-                                    Spacer(minLength: 0)
-                                } else {
-                                    Spacer(minLength: 2)
-                                    HStack(spacing: 5) {
-                                        Image(systemName: "eye.fill")
-                                            .font(.system(size: 11, weight: .semibold))
-                                        Text("Xem nghĩa & ví dụ")
-                                            .font(.system(size: 12, weight: .semibold))
-                                    }
-                                    .foregroundStyle(.primary)
-                                    .frame(maxWidth: .infinity)
-                                    .padding(.vertical, 6)
-                                    .background(.primary.opacity(0.07), in: Capsule())
-                                }
-                            }
+                        HStack(spacing: 6) {
+                            Image(systemName: previewFlipped ? "eye.slash.fill" : "eye.fill")
+                                .font(.system(size: 12.5, weight: .semibold))
+                            Text(previewFlipped ? "Ẩn nghĩa" : "Xem nghĩa & ví dụ")
+                                .font(.system(size: 13, weight: .semibold))
                         }
-                        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
-                        .contentShape(Rectangle())
+                        .foregroundStyle(.primary)
+                        .frame(maxWidth: .infinity, minHeight: 36)
+                        .background(.primary.opacity(0.07), in: Capsule())
+                    }
+                    .buttonStyle(.plain)
+
+                    Button {
+                        FlashCardPersistence.moveCard(step: 1)
+                        store.reloadFromDisk()
+                        WidgetCenter.shared.reloadAllTimelines()
+                        previewFlipped = false
+                    } label: {
+                        Image(systemName: "arrow.right")
+                            .font(.system(size: 16, weight: .bold))
+                            .foregroundStyle(.primary)
+                            .frame(width: 54, height: 36)
+                            .background(.primary.opacity(0.08), in: Capsule())
                     }
                     .buttonStyle(.plain)
                 }
             }
-            .padding(12)
-            .frame(height: 162)
+            .padding(14)
             .background(
-                RoundedRectangle(cornerRadius: 22, style: .continuous)
+                RoundedRectangle(cornerRadius: 24, style: .continuous)
                     .fill(Color(uiColor: .secondarySystemGroupedBackground))
             )
             .overlay(
-                RoundedRectangle(cornerRadius: 22, style: .continuous)
+                RoundedRectangle(cornerRadius: 24, style: .continuous)
                     .strokeBorder(.primary.opacity(0.08), lineWidth: 1)
             )
             .shadow(color: .black.opacity(0.08), radius: 8, y: 4)

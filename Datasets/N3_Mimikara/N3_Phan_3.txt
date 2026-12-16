@@ -1,0 +1,100 @@
+決まり | きまり | Quyết định, quy định | Danh từ | トムが勝つに決まってる。 | Tom chắc chắn sẽ thắng.
+騒ぎ | さわぎ | Sự ồn ào, rắc rối | Danh từ |  | 
+知らせ | しらせ | Thông báo, tin tức | Danh từ | 知らない。 | Tôi không biết.
+頼み | たのみ | Yêu cầu | Danh từ | 彼女はあなたからの頼みがある。 | Cô ấy muốn nhờ bạn một việc.
+疲れ | つかれ | Sự mệt mỏi | Danh từ | とても疲れた。 | Tôi mệt quá.
+違い | ちがい | Khác biệt | Danh từ | 彼はヤブ医者に違いない。 | Anh ta chắc chắn là một lang băm.
+始め | はじめ | Khởi đầu, lúc đầu | Danh từ | 雨が降り始めた。 | Trời đã bắt đầu mưa.
+続き | つづき | Tiếp tục, phần còn lại | Danh từ |  | 
+暮れ | くれ | Cuối năm | Danh từ |  | 
+行き | いき | Đi | Danh từ | 私が行きます。 | Tôi sẽ đi.
+帰り | かえり | Về | Danh từ | 家へ帰りましょう。 | Chúng ta về nhà thôi.
+急ぎ | いそぎ | Gấp, vội | Danh từ |  | 
+遅れ | おくれ | Chậm trễ, muộn | Danh từ | 遅れてごめん。 | Xin lỗi tôi đến trễ.
+貸し | かし | Cho mượn, cho vay | Danh từ | 傘を貸してくれますか。 | Bạn có thể cho tôi mượn cái ô không?
+借り | かり | Mượn, vay | Danh từ | ハンマー借りてもいい？ | Cho tôi mượn cái búa được không?
+勝ち | かち | Chiến thắng | Danh từ | くじで誰が勝ちか決めよう。 | Chúng ta hãy bỏ phiếu để quyết định người thắng cuộc.
+負け | まけ | Thua | Danh từ | 負けない！ | Tôi không thua đâu!
+迎え | むかえ | Đón, đón tiếp | Danh từ | 彼女は彼を駅に迎えに行った。 | Cô ấy đi đón anh ấy ở nhà ga.
+始まり | はじまり | Bắt đầu | Danh từ | 話は遠い昔に始まる。 | Câu chuyện bắt đầu từ rất lâu rồi.
+戻り | もどり | Trở về | Danh từ | 彼はじきに戻ります。 | Anh ấy sẽ quay trở lại ngay.
+別れ | わかれ | Chia ly, chia tay | Danh từ | 私と別れるっていうこと？ | Em định chia tay với anh, có đúng không?
+喜び | よろこび | Niềm vui, hân hạnh | Danh từ | 他人の悲しみや喜びが本当にわかる人はいない。 | Không có người nào thật sự hiểu được niềm vui và nỗi buồn của người khác.
+笑い | わらい | Cười | Danh từ | 彼女の顔には笑いが込み上げていた。 | Một nụ cười trào dâng trên khuôn mặt cô ấy.
+驚き | おどろき | Ngạc nhiên | Danh từ | 私は驚きのあまり口もきけなかった。 | Tôi đã không thể nói nên lời vì quá ngạc nhiên.
+怒り | いかり | Giận dữ, tức giận | Danh từ | 彼の目は怒りでぎらぎらしていた。 | Mắt anh ta lóe lên sự tức giận.
+悲しみ | かたしみ | Buồn | Danh từ | 全国民が王の訃報を聞き悲しんだ。 | Khi nghe tin hoàng đế băng hà, thần dân của cả vương quốc đã vô cùng thương tiếc.
+幸せな | しあわせな | Hạnh phúc | Tính từ -な | 私は幸せだ。 | Tôi hạnh phúc.
+得意な | とくいな | Đắc ý, tâm đắc | Tính từ -な | 料理が得意ですか。 | Bạn có giỏi nấu ăn không?
+苦手な | にがてな | Yếu kém, không giỏi, ngại | Tính từ -な | 私は水泳が苦手です。 | Tôi bơi không giỏi.
+熱心な | ねっしんな | Nhiệt tình | Tính từ -な | 彼らはアウトドアスポーツに熱心だ。 | Họ rất thích thú các môn thể thao ngoài trời.
+夢中な | むちゅうな | Nghiện, say mê | Tính từ -な | トムはバスケに夢中だ。 | Tom rất mê bóng rổ.
+退屈な | たいくつな | Buồn, chán | Tính từ -な | この小説は退屈だ。 | Cuốn tiểu thuyết này là một cuốn tiểu thuyết nhàm chán.
+健康な | けんこうな | Khỏe mạnh | Tính từ -な | 彼は健康そうだ。 | Anh ấy trông có vẻ khỏe mạnh.
+苦しい | くるしい | Khổ cực | Tính từ -い | 良薬口に苦し。 | Thuốc đắng dã tật.
+平気な | へいきな | Bình thản, bình tĩnh | Tính từ -な |  | 
+悔しい | くやしい | Hối tiếc, ân hận, cay cú | Tính từ -い |  | 
+うらやましい | うらやましい | Ghen tỵ | Tính từ -い |  | 
+かゆい | かゆい | Ngứa | Tính từ -い |  | 
+我慢強い | がまんづよい | Chịu đựng giỏi, nhẫn nại | Tính từ -い |  | 
+正直な | しょうじきな | Trung thực, thành thật | Tính từ -な | 正直は最良の方策。 | Thật thà là thượng sách.
+けちな | けちな | Keo kiệt | Tính từ -な |  | 
+我儘な | わがままな | Ích kỷ | Tính từ -な |  | 
+積極的な | せっきょくてきな | Tích cực, chủ động | Tính từ -な |  | 
+消極的な | しょうきょくてきな | Tiêu cực, thụ động | Tính từ -な |  | 
+満足な | まんぞくな | Thỏa mãn | Tính từ -な | これで満足ですか？ | Bạn thỏa mãn chưa?
+不満な | ふまんな | Bất mãn | Tính từ -な | 彼は口を開くと必ず何かしら不満を言う。 | Anh ta hễ mở mồm ra là y như rằng sẽ phàn nàn về điều gì đó.
+不安な | ふあんな | Bất an | Tính từ -な | 一晩中寒くて不安でした。 | Tôi cảm thấy lạnh và khó chịu suốt đêm.
+大変な | たいへんな | Kinh khủng, khủng khiếp | Tính từ -な | 大変お世話になりました。 | Bạn đã giúp đỡ tôi rất nhiều.
+無理な | むりな | Vô lý, không thể | Tính từ -な | 無理だよ！ | Khong thế nào!
+不注意な | ふちゅういな | Không chú ý, bất bẩn | Tính từ -な | 彼女は自分の不注意を恥じた。 | Cô ấy xấu hổ vì sự sơ xuất của mình.
+楽な | らくな | Thoải mái | Tính từ -な |  | 
+面倒な | めんどうな | Phiền phức | Tính từ -な | トムがメアリーの面倒をみる。 | Tom chăm sóc Mary.
+失礼な | しつれいな | Thất lễ | Tính từ -な | 失礼ですが、この席は空いていますか。 | Cho hỏi chỗ này có ai ngồi chưa ?
+当然な | とうぜんな | Đương nhiên | Tính từ -な | あなたがそれを書き留めておくべきなのは当然だ。 | Đúng ra là bạn nên viết nó ra.
+意外な | いがいな | Không ngờ đến, ngạc nhiên | Tính từ -な |  | 
+結構な | けっこうな | Tốt, đủ, được, tạm | Tính từ -な | お金は結構です。 | Tôi không cần tiền.
+派手な | はでな | Lòe loẹt | Tính từ -な |  | 
+地味な | じみな | Giản dị | Tính từ -な |  | 
+おしゃれな | おしゃれな | Hợp thời trang | Tính từ -な |  | 
+変な | へんな | Kỳ dị, kỳ quái | Tính từ -な |  | 
+不思議な | ふしぎな | Kỳ diệu, huyền bí, khó hiểu | Tính từ -な |  | 
+ましな | ましな | Tốt hơn | Tính từ -な |  | 
+むだな | むだな | Vô ích, lãng phí | Tính từ -な |  | 
+自由な | じゆうな | Tự do | Tính từ -な | 私は自由だと感じている。 | Tôi cảm thấy mình rất tự do.
+不自由な | ふじゆうな | Tàn tật, bất tiện | Tính từ -な |  | 
+温まる | あたたまる | Ấm lên | Động từ nhóm 1 |  | 
+温める | あたためる | Làm ấm, hâm nóng | Động từ nhóm 2 |  | 
+高まる | たかまる | Cao lên | Động từ nhóm 1 |  | 
+高める | たかめる | Làm cao lên | Động từ nhóm 2 |  | 
+強まる | つよまる | Mạnh lên | Động từ nhóm 1 |  | 
+強める | つよめる | Làm mạnh lên | Động từ nhóm 2 | このビタミンは病気に対する抵抗力を強めます。 | Vitamin này sẽ giúp tăng cường sức đề kháng với bệnh tật.
+弱まる | よわまる | Yếu đi | Động từ nhóm 1 |  | 
+弱める | よわめる | Làm yếu đi | Động từ nhóm 2 |  | 
+広まる | ひろまる | Rộng ra | Động từ nhóm 1 | その女優が離婚するといううわさが広まっている。 | Có một tin đồn đang lan truyền, rằng nữ diễn viên đó sẽ ly hôn.
+広める | ひろめる | Làm rộng ra | Động từ nhóm 2 |  | 
+深まる | ふかまる | Sâu | Động từ nhóm 1 |  | 
+深める | ふかめる | Sâu hơn | Động từ nhóm 2 |  | 
+世話 | せわ | Chăm sóc | Danh từ | 大変お世話になりました。 | Bạn đã giúp đỡ tôi rất nhiều.
+家庭 | かてい | Gia đình | Danh từ | 男は家を造り女は家庭を作る。 | Đàn ông xây nhà, đàn bà xây tổ ấm.
+協力 | きょうりょく | Hợp tác, hiệp lực | Danh từ |  | 
+感謝 | かんしゃ | Cảm tạ, cảm động | Danh từ | あなたの親切にとても感謝しています。 | Tôi rất biết ơn lòng tốt của bạn.
+お礼 | おれい | Đáp lễ, cảm ơn | Danh từ |  | 
+お詫び | おわび | Xin lỗi | Danh từ |  | 
+おじぎ | おじぎ | Cúi chào | Danh từ |  | 
+握手 | あくしゅ | Bắt tay | Danh từ | 握手しましょう。 | Xin hãy bắt tay.
+いじわる | いじわる | Xấu tính | Danh từ |  | 
+いたずら | いたずら | Nghịch ngợm | Danh từ |  | 
+節約 | せつやく | Tiết kiệm | Danh từ |  | 
+経営 | けいえい | Quản lý, kinh doanh | Danh từ |  | 
+反省 | はんせい | Kiểm điểm | Danh từ |  | 
+実行 | じっこう | Thực hành | Danh từ | 私達はその計画を実行した。 | Chúng tôi thực hiện kế hoạch đó.
+進歩 | しんぽ | Tiến bộ | Danh từ | 彼女は進歩している。 | Cô ấy đang tiến bộ.
+変化 | へんか | Thay đổi, biến hóa | Danh từ | 患者の症状は日ごとに変化する。 | Triệu chứng của bệnh nhân thay đổi theo từng ngày.
+発達 | はったつ | Phát triển | Danh từ | 水泳は筋肉を発達させる。 | Bơi lội giúp cơ bắp phát triển.
+体力 | たいりょく | Thể lực | Danh từ | 体力に自信はおありですか？ | Bạn có tự tin vào thể lực của bản thân không?
+出場 | しゅつじょう | Tham dự | Danh từ |  | 
+活躍 | かつやく | Hoạt động | Danh từ |  | 
+競争 | きょうそう | Cạnh tranh | Danh từ |  | 
+応援 | おうえん | Cổ vũ | Danh từ |  | 
+拍手 | はくしゅ | Vỗ tay | Danh từ |  | 

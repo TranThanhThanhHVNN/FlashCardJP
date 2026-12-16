@@ -165,18 +165,21 @@ struct StudySessionView: View {
                     .frame(maxWidth: .infinity)
                     .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
             } else {
+                let visual = CardIllustrationResolver.resolve(for: card)
                 ZStack {
                     RoundedRectangle(cornerRadius: 16, style: .continuous)
                         .fill(
                             LinearGradient(
-                                colors: [card.wordType.badgeColor.opacity(0.8), card.wordType.badgeColor.opacity(0.4)],
+                                colors: visual.gradientColors,
                                 startPoint: .topLeading,
                                 endPoint: .bottomTrailing
                             )
                         )
-                    Image(systemName: card.symbolFallback ?? "character.book.closed.fill")
-                        .font(.system(size: 52))
-                        .foregroundStyle(.white.opacity(0.92))
+                    Circle()
+                        .fill(.white.opacity(0.18))
+                        .frame(width: 96, height: 96)
+                    Text(visual.emoji)
+                        .font(.system(size: 56))
                 }
                 .frame(height: 150)
             }

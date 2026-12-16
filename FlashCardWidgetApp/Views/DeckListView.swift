@@ -5,6 +5,7 @@ struct DeckListView: View {
     @State private var showingNewDeckSheet = false
     @State private var newDeckName = ""
     @State private var newDeckDescription = ""
+    @State private var deckPendingDelete: FlashCardDeck?
 
     var body: some View {
         NavigationStack {
@@ -22,6 +23,26 @@ struct DeckListView: View {
                         } label: {
                             deckRow(deck)
                         }
+                        .swipeActions(edge: .trailing, allowsFullSwipe: false) {
+                            Button(role: .destructive) {
+                                deckPendingDelete = deck
+                            } label: {
+                                Label("Xoá", systemImage: "trash")
+                            }
+                        }
+                        .contextMenu {
+                            Button {
+                                store.selectWidgetDeck(deck.id)
+                            } label: {
+                                Label("Chọn làm bộ thẻ Widget", systemImage: "rectangle.grid.1x2.fill")
+                            }
+
+                            Button(role: .destructive) {
+                                deckPendingDelete = deck
+                            } label: {
+                                Label("Xoá bộ thẻ", systemImage: "trash")
+                            }
+                        }
                     }
                     .onDelete { indexSet in
                         for index in indexSet {
@@ -32,6 +53,12 @@ struct DeckListView: View {
             }
             .navigationTitle("Bộ thẻ Tiếng Nhật")
             .toolbar {
+                ToolbarItem(placement: .topBarLeading) {
+                    if !store.decks.isEmpty {
+                        EditButton()
+                    }
+                }
+
                 ToolbarItem(placement: .topBarTrailing) {
                     Button {
                         newDeckName = ""
@@ -41,6 +68,24 @@ struct DeckListView: View {
                         Image(systemName: "plus")
                     }
                 }
+            }
+            .alert(
+                "Xoá bộ thẻ?",
+                isPresented: Binding(
+                    get: { deckPendingDelete != nil },
+                    set: { if !$0 { deckPendingDelete = nil } }
+                ),
+                presenting: deckPendingDelete
+            ) { deck in
+                Button("Huỷ", role: .cancel) {
+                    deckPendingDelete = nil
+                }
+                Button("Xoá", role: .destructive) {
+                    store.deleteDeck(id: deck.id)
+                    deckPendingDelete = nil
+                }
+            } message: { deck in
+                Text("Bộ thẻ \"\(deck.name)\" (\(deck.cards.count) thẻ) sẽ bị xoá vĩnh viễn.")
             }
             .sheet(isPresented: $showingNewDeckSheet) {
                 NavigationStack {

@@ -27,6 +27,7 @@ enum FlashCardPersistence {
     }
 
     static func loadLibrary() -> FlashCardLibrary {
+        migrateLegacyDocumentsIfNeeded()
         let url = libraryURL()
         guard let data = try? Data(contentsOf: url) else {
             let sample = FlashCardLibrary.sampleLibrary()
@@ -43,6 +44,39 @@ enum FlashCardPersistence {
         let sample = FlashCardLibrary.sampleLibrary()
         saveLibrary(sample)
         return sample
+    }
+
+    private static func migrateLegacyDocumentsIfNeeded() {
+        guard !Bundle.main.bundlePath.hasSuffix(".appex") else { return }
+        let res = AppGroupResolver.resolve()
+        guard res.isUsingAppGroup, let groupBase = res.containerURL else { return }
+
+        let groupLibrary = groupBase.appendingPathComponent(libraryFileName)
+        guard !FileManager.default.fileExists(atPath: groupLibrary.path) else { return }
+
+        guard let docsBase = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first else {
+            return
+        }
+        let legacyLibrary = docsBase.appendingPathComponent(libraryFileName)
+        guard FileManager.default.fileExists(atPath: legacyLibrary.path) else { return }
+
+        try? FileManager.default.createDirectory(at: groupBase, withIntermediateDirectories: true)
+        try? FileManager.default.copyItem(at: legacyLibrary, to: groupLibrary)
+
+        let legacyImages = docsBase.appendingPathComponent(imagesFolderName, isDirectory: true)
+        let groupImages = groupBase.appendingPathComponent(imagesFolderName, isDirectory: true)
+        if FileManager.default.fileExists(atPath: legacyImages.path) {
+            try? FileManager.default.createDirectory(at: groupImages, withIntermediateDirectories: true)
+            if let files = try? FileManager.default.contentsOfDirectory(atPath: legacyImages.path) {
+                for file in files {
+                    let src = legacyImages.appendingPathComponent(file)
+                    let dst = groupImages.appendingPathComponent(file)
+                    if !FileManager.default.fileExists(atPath: dst.path) {
+                        try? FileManager.default.copyItem(at: src, to: dst)
+                    }
+                }
+            }
+        }
     }
 
     static func saveLibrary(_ library: FlashCardLibrary) {

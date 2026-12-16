@@ -1,0 +1,100 @@
+資格 | しかく | Bằng cấp, xứng đáng | Danh từ |  | 
+申請 | しんせい | Đăng ký, ứng tuyển | Danh từ |  | 
+本人 | ほんにん | Người được nói đến, chính chủ | Danh từ |  | 
+契約 | けいやく | Hợp đồng | Danh từ |  | 
+証明 | しょうめい | Chứng minh, bằng chứng | Danh từ |  | 
+変更 | へんこう | Thay đổi | Danh từ | プロフィール写真を変更したよ。 | Tôi đã thay đổi ảnh đại diện của mình.
+保存 | ほぞん | Bảo tồn, bảo quản | Danh từ | 冷蔵庫は食べ物を保存するのに役立つ。 | Tủ lạnh giúp bảo quản thức ăn.
+保護 | ほご | Bảo vệ, bảo hộ | Danh từ |  | 
+環境 | かんきょう | Môi trường | Danh từ | 良い環境は良い人間を作るのだ。 | Một môi trường tốt sẽ tạo ra những con người tốt.
+資源 | しげん | Tài nguyên | Danh từ |  | 
+不足 | ふそく | Thiếu, không đầy đủ | Danh từ | その地域ではまだ食料が不足している。 | Khu vực đó vẫn còn đang thiếu lương thực.
+平均 | へいきん | Trung bình, bình quân | Danh từ |  | 
+割合 | わりあい | Tỷ lệ, tương đối | Danh từ |  | 
+商売 | しょうばい | Kinh doanh, buôn bán | Danh từ | 彼は商売の経験が豊かだった。 | Anh ấy có nhiều kinh nghiệm trong việc buôn bán.
+商品 | しょうひん | Sản phẩm | Danh từ |  | 
+質 | しつ | Chất lượng | Danh từ | トムは、低脂肪・高タンパク質ダイエットをしています。 | Tom đang theo chế độ ăn kiêng ít mỡ nhiều đạm.
+型 | かた | Mẫu, kiểu mẫu | Danh từ | この型の携帯電話はよく売れています。 | Mẫu điện thoại này đang bán rất chạy.
+生産 | せいさん | Sinh sản, Sản xuất | Danh từ |  | 
+消費 | しょうひ | Tiêu dùng, tiêu thụ | Danh từ |  | 
+倒産 | とうさん | Phá sản | Danh từ |  | 
+携帯 | けいたい | Mang theo, di động | Danh từ | 私は携帯を捜している。 | Tôi đang tìm điện thoại của tôi.
+現代 | げんだい | Hiện đại, ngày nay | Danh từ | 離婚は現代ではますますありふれたものになりつつある。 | Việc ly hôn đang ngày càng trở nên phổ biến trong xã hội hiện đại.
+世紀 | せいき | Thế kỷ | Danh từ |  | 
+都市 | とし | Thành phố, đô thị | Danh từ | 世界で最も大きな都市の一つだ。 | Đây là một trong những thành phố lớn nhất thế giới.
+地方 | ちほう | Địa phương | Danh từ |  | 
+上る | のぼる | Leo lên | Động từ nhóm 1 |  | 
+下る | くだる | Xuống | Động từ nhóm 1 |  | 
+進む | すすむ | Tiến lên, tiến bộ | Động từ nhóm 1 |  | 
+進める | すすめる | Tiến lên | Động từ nhóm 2 |  | 
+通る | とおる | Thông qua, đỗ (kỳ thi), được chấp nhận | Động từ nhóm 1 |  | 
+通す | とおす | Xuyên qua, thông qua, chp phép | Động từ nhóm 1 |  | 
+超える | こえる | Vượt qua | Động từ nhóm 2 | 彼女は四十歳を超えていると思う。 | Tôi nghĩ là cô ấy đã ngoài 40 tuổi.
+過ぎる | すぎる | Quá, đi qua | Động từ nhóm 2 | 食べ過ぎると太る。 | Ăn quá nhiều sẽ béo.
+過ごす | すごす | Trải qua, dành (thời gian) | Động từ nhóm 1 | トムは丸一日、写真を撮りながら過ごした。 | Tom đã dành cả ngày để chụp ảnh.
+移る | うつる | Di chuyển, lây | Động từ nhóm 1 | 馬鹿が移るまえにそのような宗教に関わらんほうがいい。 | Bạn nên tránh xa cái tôn giáo đó đi trước khi bạn biến thành một đứa ngu xuẩn.
+移す | うつす | Di chuyển, lây | Động từ nhóm 1 |  | 
+連れる | つれる | Dẫn đi | Động từ nhóm 2 | 良かったら連れてくよ。 | Nếu được thì hãy dẫn tôi đi theo.
+寄る | よる | Ghé vào | Động từ nhóm 1 |  | 
+寄せる | よせる | Ghé vào, tạt vào | Động từ nhóm 2 | 蛾は光に引き寄せられる。 | Bướm đêm bị ánh sáng thu hút.
+与える | あたえる | Cho, cung cấp, gây ra | Động từ nhóm 2 | わが軍は敵に痛撃を与えた。 | Quân ta đã giáng một đòn nặng nề vào địch.
+得る | える | Đạt được, có được | Động từ nhóm 2 | 誤解され得るものはいずれすべて誤解されるであろう。 | Cái gì dễ bị hiểu lầm thì sẽ luôn như vậy thôi.
+向く | むく | Hướng, thích hợp | Động từ nhóm 1 |  | 
+向ける | むける | Hướng, quay | Động từ nhóm 2 | 男は刑事に銃を向けた。 | Tom chĩa súng vào người thám tử đó.
+勧める | すすめる | Gợi ý, yêu cầu | Động từ nhóm 2 |  | 
+薦める | すすめる | Gợi ý, tiến cử | Động từ nhóm 2 |  | 
+任せる | まかせる | Giao phó | Động từ nhóm 2 |  | 
+守る | まもる | Tuân thủ, bảo vệ | Động từ nhóm 1 | 金のゴーレムは宝を守るためのガーディアンです。 | Golem vàng là thần gác đền bảo vệ kho báu.
+争う | あらそう | Tranh giành, tranh cãi, chiến đấu | Động từ nhóm 1 |  | 
+望む | のぞむ | Mong muốn | Động từ nhóm 1 | 誰もが自分にないものを望む。 | Ai cũng ao ước những thứ mà mình không có.
+信じる | しんじる | Tin tưởng | Động từ nhóm 2 | 信じられない！ | Tôi không tin!
+通じる | つうじる | Hiểu, thông qua | Động từ nhóm 2 | 二つの道どちらか一方が駅に通じている。 | Một trong hai con đường này sẽ dẫn đến nhà ga.
+飽きる | あきる | Chán, ngấy | Động từ nhóm 2 | ファストフードはもう飽きた。 | Tôi ngán thức ăn nhanh quá rồi.
+思いつく | おもいつく | Nghĩ ra | Động từ nhóm 1 |  | 
+思いやる | おもいやる | Quan tâm, thông cảm | Động từ nhóm 1 |  | 
+熱中する | ねっちゅうする | Mải mê, nghiện | Động từ nhóm 3 |  | 
+暮らす | くらす | Sống | Động từ nhóm 1 | ベッドが四つある部屋に暮らす。 | Tôi sống trong một căn phòng có bốn cái giường.
+巻く | まく | Quấn, quàng, bọc | Động từ nhóm 1 | 経済社会を取り巻く環境の変化が著しい。 | Sự thay đổi bối cảnh xã hội rất rõ rệt.
+結ぶ | むすぶ | Buộc, nối | Động từ nhóm 1 |  | 
+済む | すむ | Kết thúc, hoàn tất | Động từ nhóm 1 |  | 
+出来る | できる | Hoàn thành | Động từ nhóm 2 | 急ぐと無駄が出来る。 | Dục tốc bất đạt.
+切れる | きれる | Cắt, hết, hết hạn | Động từ nhóm 2 | 彼は確かに頭が切れる。 | Tom quả thực là một người nhạy bén.
+切らす | きらす | Hết, dùng hết | Động từ nhóm 1 | にんじんを切らせて。 | Cắt cà rốt giúp tôi.
+伝わる | つたわる | Được truyền đi, lan truyền | Động từ nhóm 1 |  | 
+伝える | つたえる | Truyền | Động từ nhóm 2 | 我々はお互いに身振りで意見を伝えあった。 | Chúng tôi truyền đạt ý tưởng cho nhau bằng cử chỉ.
+続く | つづく | Tiếp tục, xảy ra, lặp lại, theo sau | Động từ nhóm 1 | 嵐はいつまで続くのだろうか。 | Cơn bão sẽ kéo dài đến bao giờ?
+続ける | つづける | Tiếp tục | Động từ nhóm 2 | 走り続けた。 | Tôi đã tiếp tục chạy.
+つながる | つながる | Được kết nối, được thông qua | Động từ nhóm 1 |  | 
+つなぐ | つなぐ | Kết nối | Động từ nhóm 1 |  | 
+つなげる | つなげる | Kết nối, làm chặt thêm | Động từ nhóm 2 |  | 
+伸びる | のびる | Lớn lên, tăng thêm, dài ra | Động từ nhóm 2 |  | 
+伸ばす | のばす | Nuôi dài, tăng | Động từ nhóm 1 |  | 
+延びる | のびる | Bị trì hoãn, bị kéo dài | Động từ nhóm 2 |  | 
+延ばす | のばす | Làm hoãn, kéo dài | Động từ nhóm 1 |  | 
+重なる | かさなる | Lồng vào nhau, chồng chất | Động từ nhóm 1 | お祭りの日と試験の日が重なっている。 | Ngày diễn ra lễ hội trùng với ngày diễn ra kỳ thi.
+重ねる | かさねる | Lồng vào nhau | Động từ nhóm 2 |  | 
+広がる | ひろがる | Rộng | Động từ nhóm 1 | 妙な噂が広がっている。 | Những tin đồn kỳ lạ đang lan rộng.
+広げる | ひろげる | Mở rộng | Động từ nhóm 2 |  | 
+載る | のる | Lên, vừa | Động từ nhóm 1 |  | 
+載せる | のせる | Cho lên, đăng tải | Động từ nhóm 2 |  | 
+そろう | そろう | Tụ tập, thu thập, hợp | Động từ nhóm 1 |  | 
+そろえる | そろえる | Tập hợp, chuẩn bị, hợp | Động từ nhóm 2 |  | 
+まとまる | まとまる | Tổng hợp, thống nhất | Động từ nhóm 1 |  | 
+まとめる | まとめる | Tập hợp, gom lại, sắp xếp | Động từ nhóm 2 |  | 
+付く | つく | Dính, gắn | Động từ nhóm 1 |  | 
+付ける | つける | Bôi, phết, gắn | Động từ nhóm 2 | トムは名札を付けてるよ。 | Tom đang đeo thẻ tên đấy.
+たまる | たまる | Lưu trữ, tích tự | Động từ nhóm 1 |  | 
+ためる | ためる | Tích tụ lại | Động từ nhóm 2 |  | 
+交じる | まじる | Lẫn vào, xen vào (vẫn phân biệt được từng thứ) | Động từ nhóm 2 |  | 
+交ざる | まざる | Lẫn vào, xen vào (vẫn phân biệt được từng thứ) | Động từ nhóm 1 |  | 
+交ぜる | まぜる | Trộn lẫn, xen vào (vẫn phân biệt được từng thứ) | Động từ nhóm 2 |  | 
+解ける | とける | Được giải (bài toán), được tháo (nút buộc), tan biến (hiểu lầm) | Động từ nhóm 2 | そのパズルを解けなかった。 | Tôi đã không thể giải được câu đố đó.
+解く | とく | Giải (bài toán), tháo (nút buộc), xoá bỏ (hiểu lầm) | Động từ nhóm 1 |  | 
+含む | ふくむ | Chứa, bao gồm | Động từ nhóm 1 |  | 
+含める | ふくめる | Bao gồm | Động từ nhóm 2 |  | 
+抜ける | ぬける | Tháo, tuột | Động từ nhóm 2 | お母さんは森を通り抜けた。 | Mẹ tôi đã băng qua (khu) rừng.
+抜く | ぬく | Lấy ra, nhổ, cho qua, bỏ, thư giãn | Động từ nhóm 1 | 雑草を抜くなら、根っこから。 | Nhổ cỏ thì phải nhổ tận gốc.
+現れる | あらわれる | Xuất hiện, hiện ra | Động từ nhóm 2 | 彼はどこからともなく現れた。 | Anh ấy đã bỗng nhiên xuất hiện.
+現す | あらわす | Làm hiện ra | Động từ nhóm 1 |  | 
+表れる | あらわれる | Biểu hiện (trên mặt) | Động từ nhóm 2 |  | 
+表す | あらわす | Biểu thị, biểu lộ | Động từ nhóm 1 |  | 
